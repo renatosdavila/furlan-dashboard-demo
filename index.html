@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Demonstração do Furlan Dashboard, sistema de gestão interna da Furlan Dancewear. Todos os dados exibidos são fictícios.">
+<title>Furlan Dashboard | Demonstração</title>
+<link rel="icon" href="img/marca.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="faixa">Demonstração pública. Todos os números, pedidos e produtos desta página são <strong>fictícios</strong>.</div>
+
+<header class="topo">
+  <div class="marca">
+    <img src="img/marca.svg" alt="" width="34" height="34">
+    <span>Furlan Dashboard</span>
+  </div>
+  <nav aria-label="Seções da página">
+    <a href="#demonstracao">Demonstração</a>
+    <a href="#funcionalidades">Funcionalidades</a>
+    <a href="#integracoes">Integrações</a>
+    <a href="#privacidade">Uso e privacidade</a>
+  </nav>
+</header>
+
+<main>
+  <section class="abertura">
+    <h1>A central comercial e operacional da Furlan Dancewear</h1>
+    <p>O Furlan Dashboard reúne vendas, pedidos e relatórios dos canais da Furlan, marca de moda para ballet masculino.</p>
+    <p class="aviso-uso">Aplicativo destinado <strong>exclusivamente à gestão interna da Furlan Dancewear</strong>. Não é um produto à venda nem um serviço aberto a terceiros.</p>
+  </section>
+
+  <section id="demonstracao" aria-labelledby="t-demo">
+    <div class="titulo-secao">
+      <h2 id="t-demo">Demonstração interativa</h2>
+      <span class="selo ficticio">Dados fictícios</span>
+    </div>
+
+    <div class="painel janela">
+      <div class="barra">
+        <div class="abas" role="group" aria-label="Telas da demonstração">
+          <button type="button" data-tela="visao" aria-pressed="true">Visão comercial</button>
+          <button type="button" data-tela="pedidos" aria-pressed="false">Pedidos</button>
+          <button type="button" data-tela="relatorios" aria-pressed="false">Relatórios</button>
+          <button type="button" data-tela="estoque" aria-pressed="false">Estoque (planejado)</button>
+        </div>
+        <div class="abas" role="group" aria-label="Período" id="periodos">
+          <button type="button" data-dias="7" aria-pressed="false">7 dias</button>
+          <button type="button" data-dias="30" aria-pressed="true">30 dias</button>
+          <button type="button" data-dias="90" aria-pressed="false">90 dias</button>
+        </div>
+      </div>
+      <div id="tela" aria-live="polite"></div>
+      <noscript><p>Ative o JavaScript para ver a demonstração interativa.</p></noscript>
+    </div>
+  </section>
+
+  <section id="funcionalidades" aria-labelledby="t-func">
+    <div class="titulo-secao"><h2 id="t-func">Funcionalidades</h2></div>
+    <ul class="grade">
+      <li class="painel"><span class="selo existe">Disponível</span><h3>Dashboard comercial</h3><p>Faturamento total, comparação entre canais e produtos mais vendidos.</p></li>
+      <li class="painel"><span class="selo existe">Disponível</span><h3>Indicadores de vendas e faturamento</h3><p>Pedidos, peças vendidas, ticket médio e evolução por período.</p></li>
+      <li class="painel"><span class="selo existe">Disponível</span><h3>Acompanhamento de pedidos</h3><p>Central de pedidos a separar, agrupados por canal, com lista de separação.</p></li>
+      <li class="painel"><span class="selo existe">Disponível</span><h3>Relatórios comerciais</h3><p>Consolidação por período e por canal, com exportação.</p></li>
+      <li class="painel"><span class="selo planejado">Planejado</span><h3>Controle de estoque</h3><p>Saldo por modelo, cor e tamanho, com aviso de reposição. Ainda não implementado.</p></li>
+    </ul>
+  </section>
+
+  <section id="integracoes" aria-labelledby="t-int">
+    <div class="titulo-secao"><h2 id="t-int">Integrações</h2></div>
+    <ul class="grade tres">
+      <li class="painel canal site"><span class="selo existe">Disponível</span><h3>Nuvemshop</h3><p>Integração por API oficial, somente leitura, no aplicativo interno.</p></li>
+      <li class="painel canal ml"><span class="selo planejado">Planejado</span><h3>Mercado Livre</h3><p>Integração por API ainda não ativa. A finalidade inicial é <strong>somente consulta e análise de dados</strong> da própria conta da Furlan, sem alterar anúncios, preços ou pedidos.</p></li>
+      <li class="painel canal amz"><span class="selo planejado">Planejado</span><h3>Amazon</h3><p>Integração por API ainda não ativa. Prevista para consulta de dados da própria conta.</p></li>
+    </ul>
+    <p class="nota">Esta página de demonstração não se conecta a nenhuma dessas plataformas.</p>
+  </section>
+
+  <section id="privacidade" aria-labelledby="t-priv">
+    <div class="titulo-secao"><h2 id="t-priv">Uso e privacidade</h2></div>
+    <div class="painel texto">
+      <ul>
+        <li>Uso exclusivo da Furlan Dancewear, para a gestão das próprias contas de venda.</li>
+        <li>No Mercado Livre, o acesso pretendido é inicialmente de leitura, com as permissões mínimas necessárias.</li>
+        <li>Os dados obtidos não serão vendidos nem compartilhados para fins publicitários.</li>
+        <li>Esta demonstração não pede login, não usa cookies, não coleta informações e não envia dados a servidores.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Furlan Dancewear · Furlan Dashboard · Página de demonstração com dados fictícios.</p>
+  <p>Mercado Livre, Nuvemshop e Amazon são marcas de seus respectivos titulares. Esta página não é afiliada nem endossada por eles.</p>
+</footer>
+
+<script src="demo.js"></script>
+</body>
+</html>
